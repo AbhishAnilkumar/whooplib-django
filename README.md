@@ -1,4 +1,4 @@
-# whooplib-django
+# whooplib-django 0.1.0
 
 Unofficial Django integration for the Official Whoop API v2 endpoints.  
 Sync sleep, recovery, workouts, and cycle data into your Django application.
@@ -15,6 +15,14 @@ Sync sleep, recovery, workouts, and cycle data into your Django application.
 - Django admin integration
 
 ---
+
+**Early-stage library**
+
+> whooplib-django is currently in early development (v0.1).
+
+> APIs, models, and migrations may change between releases until v1.0.
+
+> Feedback and contributions are highly encouraged.
 
 ## Getting Started
 
