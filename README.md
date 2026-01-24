@@ -1,6 +1,6 @@
 # whooplib-django
 
-Unofficial Django integration for the Whoop API.  
+Unofficial Django integration for the Official Whoop API v2 endpoints.  
 Sync sleep, recovery, workouts, and cycle data into your Django application.
 
 ---
@@ -65,6 +65,7 @@ The library provides Django models for Whoop data:
 
 All models are registered in the Django admin:
 
+### [Quick Start and Detailed Docs](https://github.com/AbhishAnilkumar/whooplib-django/blob/main/docs.md)
 
 ## License
 
@@ -80,4 +81,4 @@ Contributions are welcome via pull requests or issues.
 
 ## Support
 
-https://github.com/AbhishAnilkumar/whooplib-django
+For issues, questions, or contributions: https://github.com/AbhishAnilkumar/whooplib-django
